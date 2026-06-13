@@ -1,0 +1,11 @@
+uploads
+storage
+myenv2
+test_hybrid.py
+__pycache__
+.venv
+eval_dataset.json
+.env
+requirements2.txt
+.env.example.txt
+.DS_Store

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAG Document Assistant</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>RAG Document Assistant</h1>
+      <p>Upload a PDF and ask questions grounded in your document.</p>
+    </header>
+
+    <section class="panel upload-panel">
+      <h2>1. Upload PDF</h2>
+      <div class="upload-row">
+        <input type="file" id="pdfFile" accept="application/pdf" />
+        <button id="uploadBtn">Upload</button>
+      </div>
+      <p id="uploadStatus" class="status"></p>
+      <p id="documentId" class="document-id"></p>
+    </section>
+
+    <section class="panel chat-panel">
+      <h2>2. Ask Questions</h2>
+      <div id="chatLog" class="chat-log"></div>
+      <div class="ask-row">
+        <input type="text" id="questionInput" placeholder="Ask a question about your document..." disabled />
+        <button id="askBtn" disabled>Send</button>
+      </div>
+    </section>
+
+    <footer>
+      <a href="/docs" target="_blank">API Docs</a>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

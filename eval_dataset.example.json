@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Replace with a real question from your PDF",
+    "relevant_chunk_ids": ["chunk_0"],
+    "relevance_grades": {
+      "chunk_0": 2
+    }
+  },
+  {
+    "question": "Another question that should match a different chunk",
+    "relevant_chunk_ids": ["chunk_3", "chunk_4"],
+    "relevance_grades": {
+      "chunk_3": 2,
+      "chunk_4": 1
+    }
+  }
+]

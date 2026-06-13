@@ -1,0 +1,14 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+.env
+uploads
+storage
+eval_dataset.json
+eval_dataset.example.json
+terminals
+.cursor
+*.md
+!README.md
